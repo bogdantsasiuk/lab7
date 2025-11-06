@@ -1,0 +1,61 @@
+body {
+  background-color: white;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.box {
+  height: 100px;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: aqua;
+  font-size: 1.5rem;
+}
+.flex-container {
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 5px solid black;
+}
+#box1{
+  align-self: flex-end;
+  background-color: lightgreen;
+}
+#box6{
+  align-self: flex-start;
+  background-color: coral;
+}
+#box9{
+  align-self: flex-end;
+  background-color: thistle;
+}
+#box4{
+  align-self: center;
+  background-color: lightpink;
+}
+#box5{
+background-color: lime;
+align-self: flex-end;
+}
+#box2{
+  background-color: orange;
+  align-self: flex-start;
+}
+#box8{
+  background-color: yellow;
+  align-self: center;
+}
+#box3{
+  background-color: rgb(164, 107, 124);
+  border: 2px solid black;
+}
+#box7{
+  background-color: lightblue;
+  align-self: flex-start;
+  border: 3px purple dashed;
+}

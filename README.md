@@ -1,1 +1,1 @@
-# lab7
+# fist-project
